@@ -1,32 +1,32 @@
 {
-  "version": "2.0.3",
-  "notes": "Inkwell 2.0.3",
-  "pub_date": "2026-12-16T18:53:05Z",
+  "version": "2.0.4",
+  "notes": "Inkwell 2.0.4",
+  "pub_date": "2026-12-16T19:07:31Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdG5uVkovY3kyUS90Uk9pcldFVmx6TDFrMHpUUFphNXhiQTRYV0R4M1NaQmQreStZR1Z0ZjlYUmlXSWliUCs0dUlDK25yTkR0K2FFenE2OWlLZG1oRUx0NFZJWUI2Z0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3MTYwCWZpbGU6aW5rd2VsbC5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjMKL1NFTUlKRDVjcDN2eXlkcHk5Slo0ZER4WWYrY0ZQUnRHRURwSEhWWVcvNVIreWxPQW5Saks5NjllTEZmSW96eVczS3FpZjNMNVFxTnYwbU9NTDlzQUE9PQo=",
-      "url": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell_2.0.3_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdG5uVkovY3kyUTdFU0xvTS83VGx4bUdEWnJ1Q05qSG0rb2J4c3I5ZURGcWp6a0NpeVJWbUc5dWlLSnlmVUkyY3BDTXRZRFhXMHlKVldIU0kweXFFR3hGMHlYMEFhRWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3ODkzCWZpbGU6aW5rd2VsbC5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjQKQkYvb1hyb3pFS1VaMUc5NGRHaVVJNkNBR0R2NEpKTEpsZlh0ZGoweGU2VlFwd010UnpiRkdBWWZkSlcwQWhYMXZWaUJpc2ZZWFZyRjVBbnAyMXByQnc9PQo=",
+      "url": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell_2.0.4_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdG5uVkovY3kyUS90Uk9pcldFVmx6TDFrMHpUUFphNXhiQTRYV0R4M1NaQmQreStZR1Z0ZjlYUmlXSWliUCs0dUlDK25yTkR0K2FFenE2OWlLZG1oRUx0NFZJWUI2Z0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3MTYwCWZpbGU6aW5rd2VsbC5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjMKL1NFTUlKRDVjcDN2eXlkcHk5Slo0ZER4WWYrY0ZQUnRHRURwSEhWWVcvNVIreWxPQW5Saks5NjllTEZmSW96eVczS3FpZjNMNVFxTnYwbU9NTDlzQUE9PQo=",
-      "url": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell_2.0.3_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdG5uVkovY3kyUTdFU0xvTS83VGx4bUdEWnJ1Q05qSG0rb2J4c3I5ZURGcWp6a0NpeVJWbUc5dWlLSnlmVUkyY3BDTXRZRFhXMHlKVldIU0kweXFFR3hGMHlYMEFhRWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3ODkzCWZpbGU6aW5rd2VsbC5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjQKQkYvb1hyb3pFS1VaMUc5NGRHaVVJNkNBR0R2NEpKTEpsZlh0ZGoweGU2VlFwd010UnpiRkdBWWZkSlcwQWhYMXZWaUJpc2ZZWFZyRjVBbnAyMXByQnc9PQo=",
+      "url": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell_2.0.4_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdG5uVkovY3kyUTV6aFVLeFluMVlVMHpucURTbm9SSkpkYVFLZ2pwVHJsaEFidVNPdzJ0OGpJV21iNGhEczFaekdYTmlDWHBRTTViTEdkQzJhaDQraTZicEJJYUNCTGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3MDkyCWZpbGU6aW5rd2VsbF8yLjAuM194NjRfZW4tVVMubXNpCXZlcnNpb246Mi4wLjMKTTRmT21Ec2Y1T0xMSGtzV3ZaNk90Z1lTcGpIUDV3Y2xKQmU2S0I3ZTE1UlA5YVNVVFJPTkxPZ2FmdE1YQUpDZTBUVmEwbnZpQytiSCtOdWtsZFh2RHc9PQo=",
-      "url": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell_2.0.3_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdG5uVkovY3kyUXdHTWF3L1hTM0NVZmovVVhsZ0swb2JaKzgvbGhIWHZ2NDVhZVVKdkVTMEg0MHBqb2M0amVqOEZSbGh6VTZhWThydTB6ckNlUk1tQ0JPdUVGUkFnR0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ4MDAxCWZpbGU6aW5rd2VsbF8yLjAuNF94NjRfZW4tVVMubXNpCXZlcnNpb246Mi4wLjQKTmFDRU1uOUpQbEhTRGxGOUs3YlFhOW5ValNJWUp4VWN6eklpTzFPN2tqaFJMOTF3VW8wclNBYWc0ZTdpOEtmYi9raWdCVHZWZjJSeTRaYWNOODlCRFE9PQo=",
+      "url": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell_2.0.4_x64_en-US.msi"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdG5uVkovY3kyUTY2NWdmNXRVR05HNXhURDR5amJkQyt1QW5xTzFPR0oxUnZUTmNndTdoRlBwUC9vNEZEbkFJZ0tvbDJHU3o3QlJ0U1VYQzY3cEs1djQ2akR5T1krMmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3MTY0CWZpbGU6aW5rd2VsbF8yLjAuM19hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuMC4zCjZVKy80Rm9kZ256RGlXK3BrVXpqayswYmkrKzZGb3VNYUtJajRUTXI0c056Yzc3c0pPL2JzYSsvMHduQy9YKy9DbWtha3NtMjFWRlhSeWd5MS9WaUR3PT0K",
-      "url": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell_2.0.3_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdG5uVkovY3kyUTJ4V01jYlh0Y3ZIeDk0aFZ2YitQRWluWWZzNDJEL1dSTHhrVURCb3B0dGlnaUtHZzJXbjIrMEltd3FselRuUlBTQmNDM3NiaFVOeGtPckVrQmRtWVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3OTE2CWZpbGU6aW5rd2VsbF8yLjAuNF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuMC40ClJVYmU2a3dGeTJ0WmwyYnBnM1Z2dXZ4UGpOdzU1U3J1QUh1SUtlb21yRFZCaVRmSlNPVkJjNWsxV3JxNUFGd3dnMEVKRittTnYvUVBKL2RiK29RdUF3PT0K",
+      "url": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell_2.0.4_amd64.AppImage"
     }
   },
   "installers": {
-    "darwin-aarch64-dmg": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell_2.0.3_universal.dmg",
-    "darwin-x86_64-dmg": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell_2.0.3_universal.dmg",
-    "windows-x86_64-exe": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell_2.0.3_x64-setup.exe",
-    "windows-x86_64-msi": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell_2.0.3_x64_en-US.msi",
-    "linux-x86_64-appimage": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell_2.0.3_amd64.AppImage",
-    "linux-x86_64-deb": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell_2.0.3_amd64.deb",
-    "linux-x86_64-rpm": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.3/inkwell-2.0.3-1.x86_64.rpm"
+    "darwin-aarch64-dmg": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell_2.0.4_universal.dmg",
+    "darwin-x86_64-dmg": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell_2.0.4_universal.dmg",
+    "windows-x86_64-exe": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell_2.0.4_x64-setup.exe",
+    "windows-x86_64-msi": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell_2.0.4_x64_en-US.msi",
+    "linux-x86_64-appimage": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell_2.0.4_amd64.AppImage",
+    "linux-x86_64-deb": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell_2.0.4_amd64.deb",
+    "linux-x86_64-rpm": "https://github.com/LoganBradley787/inkwell-updates/releases/download/v2.0.4/inkwell-2.0.4-1.x86_64.rpm"
   }
 }
